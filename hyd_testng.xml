@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<listeners>
+<listener class-name="utilities.Reports_pos"></listener>
+</listeners>
+<parameter name="Browser" value="chrome"></parameter>
+<parameter name="URL" value="https://devqa-pos.w3testing.com"></parameter>
+ 
+   <test thread-count="5" name="Test2">
+    <classes> 
+     <class name="testCases.tc_4_HRM"/>
+     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

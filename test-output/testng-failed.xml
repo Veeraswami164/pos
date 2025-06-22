@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <parameter name="URL" value="https://devqa-pos.w3testing.com"/>
+  <parameter name="Browser" value="chrome"/>
+  <listeners>
+    <listener class-name="utilities.Reports_pos"/>
+  </listeners>
+  <test thread-count="5" name="Test2(failed)">
+    <classes>
+      <class name="testCases.tc_4_HRM">
+        <methods>
+          <include name="openapplication"/>
+          <include name="HRMdropdown"/>
+        </methods>
+      </class> <!-- testCases.tc_4_HRM -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+</suite> <!-- Failed suite [Suite] -->
